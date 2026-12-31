@@ -1,6 +1,6 @@
 # Eduresearch
 
-> **Hệ thống Quản lý và Phân tích Khảo sát Giáo dục Đại học Chuẩn Quốc Tế (APA 7th Edition)**
+> **Hệ thống Quản lý và Phân tích Khảo sát Giáo dục Đại học
 
 EduResearch là nền tảng số hóa toàn diện quy trình nghiên cứu khoa học giáo dục: từ thiết kế bảng hỏi khảo sát đa dạng thang đo, phân phối thực địa qua mã QR, thu thập dữ liệu định lượng & định tính trực tuyến, kiểm định làm sạch dữ liệu tự động, đến phân tích thống kê chuyên sâu (Cronbach Alpha, EFA/KMO, Pearson Correlation) và xuất báo cáo học thuật hoàn chỉnh chuẩn APA 7 (.doc).
 
@@ -17,7 +17,6 @@ EduResearch là nền tảng số hóa toàn diện quy trình nghiên cứu kho
    - **Độ tin cậy thang đo**: Tính toán hệ số Cronbach's Alpha và tương quan biến - tổng.
    - **Phân tích nhân tố khám phá (EFA)**: Kiểm định KMO, kiểm định Bartlett's và ma trận xoay nhân tố Varimax.
    - **Ma trận tương quan Pearson**: Tương quan cặp $r$ (2-tailed) với mức ý nghĩa $p < 0.05^*$ và $p < 0.01^{**}$, kiểm tra đa cộng tuyến.
-   - **Xuất Báo cáo Học thuật APA 7 (.doc)**: Tự động tạo file Word định dạng chuẩn viện nghiên cứu với đầy đủ bảng biểu và trích dẫn.
 
 3. **Thu Thập & Phân Tích Ý Kiến Định Tính (Qualitative Text Analytics)**:
    - Thu thập ý kiến tự luận văn bản, phân loại cảm xúc (Sentiment Analysis).
